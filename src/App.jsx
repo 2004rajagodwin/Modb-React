@@ -8,6 +8,8 @@ import "bootstrap-icons/font/bootstrap-icons.css";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Header from "./components/header";
 import About from "./pages/about";
+import ContactUs from "./pages/contactus";
+import Footer from "./components/footer";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -24,7 +26,11 @@ function App() {
        
         <Route path="/" element={<Home />} />
         <Route path="about" element={<About/>}/>
+        <Route path='contactus'  element = {<ContactUs/>}/>
       </Routes>
+
+<Footer/>
+
     </Router>
   );
 }

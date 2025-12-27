@@ -11,10 +11,11 @@ export default function Header() {
     { label: 'Services', href: '#' },
     { label: 'Solutions', href: '#' },
   
-    { label: 'Contact', href: '#' },
+    { label: 'Contact', href: '/contactus' },
   ];
 
   return (
+
     <header className="rea-new-nav-wrapper">
       <nav className="rea-new-nav-container">
         <div className="container-fluid px-4">
